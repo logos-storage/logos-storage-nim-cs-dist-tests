@@ -92,7 +92,7 @@ namespace StoragePlugin
 
         public ILogosStorageSetup WithNoBootstrapNodes()
         {
-            NoBootstrapNodes = true;
+            BootstrapSpr = null;
             return this;
         }
 
