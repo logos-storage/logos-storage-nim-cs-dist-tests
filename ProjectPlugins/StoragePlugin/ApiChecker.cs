@@ -10,7 +10,7 @@ namespace StoragePlugin
     public class ApiChecker
     {
         // <INSERT-OPENAPI-YAML-HASH>
-        private const string OpenApiYamlHash = "90-F0-4D-FD-DA-60-55-A9-DA-37-07-88-4C-76-15-C7-94-32-30-22-E1-DA-71-19-0D-C8-D4-93-7F-8D-9E-49";
+        private const string OpenApiYamlHash = "E1-48-0F-D6-85-44-CA-02-43-D1-21-D2-1E-0B-F7-64-25-D4-23-F7-BE-BC-B4-47-26-C2-47-B8-89-44-35-7E";
         private const string OpenApiFilePath = "/logosstorage/openapi.yaml";
         private const string DisableEnvironmentVariable = "StoragePlugin_DISABLE_APICHECK";
 
